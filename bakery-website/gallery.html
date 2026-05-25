@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+         body {
+            margin: 0;
+        }
+        .gallery h2 {
+          margin: 0;
+           padding-top: 20px; 
+        }
+        .gallery{
+             text-align:center;
+             font-size: 22px;
+             text-shadow: 0 3px 6px brown;
+             color:bisque;
+             background-color: black;
+             margin-top:0;
+             margin:0;
+        }
+
+        .banner{
+            display:flex;
+            justify-content: center;
+            border:1px solid black;
+            height:780px;
+            text-align:center;
+            font-size: 22px;
+            flex-wrap: wrap;  
+            gap: 30px; 
+            background-color: black;
+            background-position: center;
+            background-size: cover;
+        }
+        .banner img{
+            display:flex;
+            justify-content: center;
+            flex-direction: row;
+            height: 680px;
+            width:250px;
+            gap: 30px;
+            border-radius: 20px;
+            border: 4px solid antiquewhite;
+            transition: transform 0.5s ease;
+            margin-inline-start: 20px;
+        }
+        .banner img:hover{
+            transform: scale(1.08);
+
+        }
+
+        .next-container{
+           display: flex;
+           justify-content: flex-end;
+           margin-top: 30px;
+           padding-right: 30px;
+         }
+    </style>
+    <div class="gallery">
+    <h2><strong><ins>OUR GALLERY</ins></strong></h2>
+    <br><hr><br><br>
+    <div class="next-container">
+    <a href="menu.html" class="next-btn">Next →</a>
+</div>
+
+    <div class="banner">
+    <img src="https://images.pexels.com/photos/6996301/pexels-photo-6996301.jpeg">
+    <img src="https://images.pexels.com/photos/7966401/pexels-photo-7966401.jpeg">
+    <img src="https://images.pexels.com/photos/36522640/pexels-photo-36522640.jpeg">
+    <img src="https://images.pexels.com/photos/29380152/pexels-photo-29380152.jpeg">
+    <img src="https://images.pexels.com/photos/12638920/pexels-photo-12638920.jpeg">
+    </div>
+</body>
+</html>

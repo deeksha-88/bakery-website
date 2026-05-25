@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+</head>
+<body>
+    <style>
+        body {
+            margin: 0;
+        }
+       .menu{
+            background-color: black;
+            color: bisque;
+            font-size: 24px;
+            margin: 0;
+            height: 910px;
+        }
+        .menu h2{
+            text-shadow:0 3px 6px brown; 
+            text-align: center;
+            display:flex;
+            justify-content: center;
+            border:1px solid black;
+            margin: 0;
+        }
+         .images{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            background-color: black;
+            margin: 0;
+            gap: 100px;
+         }
+          .images img{
+            
+            width: 380px;
+            height: 240px;
+            border-radius: 20px;
+            border: 4px solid antiquewhite;
+            transition:1s;
+        }
+        .images img:hover{
+           transform:scale(1.1);  
+        }
+        .items{
+           display: flex;
+           justify-content: space-around;
+           margin-top: 40px;
+           padding: 20px;
+}
+
+        .left, .right{
+          width: 40%;
+          line-height: 1.8;
+}
+.next-container{
+           display: flex;
+           justify-content: flex-end;
+           margin-top: 30px;
+           padding-right: 30px;
+         }
+    </style>
+     <div class="menu">
+    <h2><strong><ins>Menu</ins></strong></h2>
+    <br><hr><br><br>
+
+    <div class="next-container">
+    <a href="contact.html" class="next-btn">Next →</a>
+</div>
+
+
+    <div class="images">
+    <img src = "https://images.pexels.com/photos/30350350/pexels-photo-30350350.jpeg" height="150px" width="500px">
+    <img src = "https://images.pexels.com/photos/8802102/pexels-photo-8802102.jpeg" height="150px" width="500px">
+    <img src = "https://images.pexels.com/photos/30403209/pexels-photo-30403209.jpeg" height="150px" width="500px">
+</div>
+    
+ 
+<div class="items">
+
+    <div class="left">
+        <p>
+        <strong>☕ Beverages</strong><br>
+        Cappuccino — ₹120<br>
+        Cold Coffee — ₹140<br>
+        Hot Chocolate — ₹150<br><br>
+
+        <strong>🧇 Waffles & Desserts</strong><br>
+        Classic Waffle — ₹180<br>
+        Nutella Waffle — ₹220<br>
+        Brownie with Ice Cream — ₹190<br>
+        </p>
+    </div>
+
+    <div class="right">
+        <p>
+        <strong>🥐 Bakery</strong><br>
+        Butter Croissant — ₹130<br>
+        Chocolate Croissant — ₹150<br>
+        Garlic Bread — ₹120<br><br>
+
+        <strong>🥪 Quick Bites</strong><br>
+        Veg Sandwich — ₹170<br>
+        French Fries — ₹140<br>
+        White Sauce Pasta — ₹240<br>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
